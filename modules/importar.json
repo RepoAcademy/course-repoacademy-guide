@@ -1,0 +1,14 @@
+{
+  "id": "importar",
+  "title": "Importe seu primeiro conteúdo",
+  "lessons": [
+    {
+      "id": "escolher-repositorio",
+      "path": "lessons/escolher-repositorio.json"
+    },
+    {
+      "id": "confirmar-importacao",
+      "path": "lessons/confirmar-importacao.json"
+    }
+  ]
+}

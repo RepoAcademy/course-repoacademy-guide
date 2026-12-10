@@ -1,0 +1,23 @@
+{
+  "id": "primeiros-passos",
+  "title": "Como usar o RepoAcademy",
+  "description": "Pratique o fluxo de estudo desde a escolha de um repositório público até a consulta das aulas salvas.",
+  "objectives": [
+    "Identificar um repositório público compatível com a RACS.",
+    "Conferir uma revisão e adicioná-la à biblioteca.",
+    "Navegar pelas aulas e reconhecer versões diferentes."
+  ],
+  "prerequisites": [
+    "Ter acesso a uma instância do RepoAcademy e a um navegador."
+  ],
+  "modules": [
+    {
+      "id": "importar",
+      "path": "modules/importar.json"
+    },
+    {
+      "id": "consultar",
+      "path": "modules/consultar.json"
+    }
+  ]
+}

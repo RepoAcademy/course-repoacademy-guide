@@ -1,0 +1,8 @@
+{
+  "id": "confirmar-importacao",
+  "revision": 1,
+  "title": "Confira a prévia e importe",
+  "required": true,
+  "estimatedMinutes": 5,
+  "content": "lessons/confirmar-importacao.md"
+}

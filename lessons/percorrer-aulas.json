@@ -1,0 +1,8 @@
+{
+  "id": "percorrer-aulas",
+  "revision": 1,
+  "title": "Abra um curso e percorra as aulas",
+  "required": true,
+  "estimatedMinutes": 4,
+  "content": "lessons/percorrer-aulas.md"
+}

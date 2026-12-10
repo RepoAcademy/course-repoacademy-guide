@@ -1,0 +1,14 @@
+{
+  "id": "consultar",
+  "title": "Consulte a biblioteca",
+  "lessons": [
+    {
+      "id": "percorrer-aulas",
+      "path": "lessons/percorrer-aulas.json"
+    },
+    {
+      "id": "gerenciar-versoes",
+      "path": "lessons/gerenciar-versoes.json"
+    }
+  ]
+}

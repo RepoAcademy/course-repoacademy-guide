@@ -1,0 +1,8 @@
+{
+  "id": "gerenciar-versoes",
+  "revision": 1,
+  "title": "Gerencie versões na biblioteca",
+  "required": true,
+  "estimatedMinutes": 5,
+  "content": "lessons/gerenciar-versoes.md"
+}

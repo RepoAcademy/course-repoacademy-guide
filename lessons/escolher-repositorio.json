@@ -1,0 +1,8 @@
+{
+  "id": "escolher-repositorio",
+  "revision": 1,
+  "title": "Escolha um repositório compatível",
+  "required": true,
+  "estimatedMinutes": 4,
+  "content": "lessons/escolher-repositorio.md"
+}
