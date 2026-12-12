@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "0.1.0",
+  "contentVersion": "0.2.0",
   "id": "guia-repoacademy",
   "title": "Primeiros passos no RepoAcademy",
   "description": "Aprenda a importar um repositório de conteúdo, navegar pelas aulas e organizar sua biblioteca.",
@@ -20,6 +20,12 @@
     {
       "id": "primeiros-passos",
       "path": "courses/primeiros-passos.json"
+    }
+  ],
+  "trails": [
+    {
+      "id": "primeiros-passos",
+      "path": "trails/primeiros-passos.json"
     }
   ]
 }
