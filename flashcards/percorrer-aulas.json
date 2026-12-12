@@ -1,0 +1,16 @@
+{
+  "flashcards": [
+    {
+      "id": "sequencia-de-aulas",
+      "revision": 1,
+      "front": "Quais links permitem andar na sequência da aula sem abrir outro curso?",
+      "back": "Próxima e Anterior, quando a aula correspondente existe."
+    },
+    {
+      "id": "primeira-abertura",
+      "revision": 1,
+      "front": "Onde você encontra um curso depois de importar o conteúdo?",
+      "back": "Na Biblioteca, abra o título do conteúdo e escolha o curso."
+    }
+  ]
+}

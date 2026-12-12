@@ -1,0 +1,16 @@
+{
+  "flashcards": [
+    {
+      "id": "versao-e-commit",
+      "revision": 1,
+      "front": "Qual é a diferença entre a versão educacional e o commit?",
+      "back": "A versão é o rótulo informado pelo autor. O commit identifica exatamente os arquivos verificados."
+    },
+    {
+      "id": "readicionar-revisao",
+      "revision": 1,
+      "front": "Quando aparece a ação Readicionar à biblioteca?",
+      "back": "Quando a revisão verificada é a mesma que você removeu da biblioteca."
+    }
+  ]
+}

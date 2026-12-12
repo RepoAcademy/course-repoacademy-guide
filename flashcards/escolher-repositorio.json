@@ -1,0 +1,16 @@
+{
+  "flashcards": [
+    {
+      "id": "nome-manifesto",
+      "revision": 1,
+      "front": "Qual é o nome do manifesto que fica na raiz do repositório?",
+      "back": "O arquivo se chama `repoacademy.json`."
+    },
+    {
+      "id": "papel-racs",
+      "revision": 1,
+      "front": "O que a sigla RACS identifica para quem importa um curso?",
+      "back": "A especificação do formato dos conteúdos que o RepoAcademy consegue interpretar."
+    }
+  ]
+}

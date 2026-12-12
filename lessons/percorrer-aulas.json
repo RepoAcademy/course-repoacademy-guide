@@ -3,6 +3,13 @@
   "revision": 1,
   "title": "Abra um curso e percorra as aulas",
   "required": true,
-  "estimatedMinutes": 4,
-  "content": "lessons/percorrer-aulas.md"
+  "estimatedMinutes": 7,
+  "content": "lessons/percorrer-aulas.md",
+  "activities": [
+    {
+      "id": "pratica-percorrer-aulas",
+      "path": "activities/percorrer-aulas.json"
+    }
+  ],
+  "flashcards": "flashcards/percorrer-aulas.json"
 }
