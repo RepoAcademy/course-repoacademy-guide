@@ -1,0 +1,11 @@
+{
+  "id": "primeiros-passos",
+  "title": "Trilha Primeiros passos no RepoAcademy",
+  "description": "Aprenda a escolher e importar um repositório de conteúdo e a usar as aulas salvas na biblioteca.",
+  "objectives": [
+    "Escolher um repositório público compatível com o RepoAcademy.",
+    "Conferir a prévia e confirmar a importação.",
+    "Percorrer as aulas e identificar versões na biblioteca."
+  ],
+  "courses": ["primeiros-passos"]
+}

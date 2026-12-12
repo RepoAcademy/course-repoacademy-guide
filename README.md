@@ -1,15 +1,15 @@
 # Primeiros passos no RepoAcademy
 
-Guia prático para quem vai usar o RepoAcademy pela primeira vez. São dois módulos e quatro aulas que acompanham o fluxo atual da aplicação.
+Guia prático para quem vai usar o RepoAcademy pela primeira vez. A trilha reúne um curso, dois módulos e quatro aulas.
 
 ## Comece aqui
 
 1. Antes da importação você pode ler a primeira aula no [GitHub](lessons/escolher-repositorio.md).
-2. No RepoAcademy, selecione **Importar** e use o endereço público deste repositório quando ele estiver disponível.
+2. No RepoAcademy, abra **Explorar** e encontre o guia. Você também pode usar o endereço público deste repositório em **Importar**.
 3. Confira o título **Primeiros passos no RepoAcademy** na prévia e confirme a adição à biblioteca.
-4. Abra **Biblioteca**, entre em **Como usar o RepoAcademy** e siga a ordem dos módulos.
+4. Abra o guia na **Biblioteca**, selecione **Trilha Primeiros passos no RepoAcademy** e siga a aula recomendada.
 
-O curso usa a RACS 1.0.0 e acompanha a versão candidata do motor durante M2-D. Os exercícios são orientações de prática escritas nas aulas.
+O curso usa a RACS 1.0.0. A versão 0.2.0 acrescenta a trilha e mantém as quatro aulas da versão 0.1.0. Os exercícios são orientações de prática escritas nas aulas.
 
 ## Licença
 
