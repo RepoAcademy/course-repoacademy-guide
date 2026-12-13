@@ -1,0 +1,36 @@
+{
+  "id": "pratica-escolher-repositorio",
+  "title": "Pratique a escolha do repositório",
+  "questions": [
+    {
+      "id": "endereco-correto",
+      "revision": 1,
+      "type": "multiple-choice",
+      "statement": "Qual endereço você deve copiar para começar a importação?",
+      "options": [
+        {
+          "id": "arquivo",
+          "text": "O endereço do arquivo de uma aula."
+        },
+        {
+          "id": "repositorio",
+          "text": "O endereço da página principal do repositório público."
+        },
+        {
+          "id": "download",
+          "text": "O endereço do download ZIP."
+        }
+      ],
+      "correctOptionId": "repositorio",
+      "explanation": "A página principal identifica o repositório cujos arquivos serão verificados."
+    },
+    {
+      "id": "manifesto-garante-importacao",
+      "revision": 1,
+      "type": "true-false",
+      "statement": "Encontrar o manifesto na raiz garante que todos os arquivos do curso são compatíveis.",
+      "correctAnswer": false,
+      "explanation": "O manifesto é o ponto de partida. A aplicação ainda verifica a versão e os demais arquivos necessários."
+    }
+  ]
+}

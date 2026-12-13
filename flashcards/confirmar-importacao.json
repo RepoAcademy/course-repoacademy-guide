@@ -1,0 +1,16 @@
+{
+  "flashcards": [
+    {
+      "id": "funcao-do-sha",
+      "revision": 1,
+      "front": "O que o código curto ao lado de Revisão identifica na prévia?",
+      "back": "Ele identifica o commit do GitHub cujos arquivos foram verificados."
+    },
+    {
+      "id": "confirmar-na-biblioteca",
+      "revision": 1,
+      "front": "Onde você confere se o curso entrou depois de adicionar à biblioteca?",
+      "back": "Abra Biblioteca e procure o título na lista."
+    }
+  ]
+}

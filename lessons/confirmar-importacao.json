@@ -3,6 +3,13 @@
   "revision": 1,
   "title": "Confira a prévia e importe",
   "required": true,
-  "estimatedMinutes": 5,
-  "content": "lessons/confirmar-importacao.md"
+  "estimatedMinutes": 8,
+  "content": "lessons/confirmar-importacao.md",
+  "activities": [
+    {
+      "id": "pratica-confirmar-importacao",
+      "path": "activities/confirmar-importacao.json"
+    }
+  ],
+  "flashcards": "flashcards/confirmar-importacao.json"
 }

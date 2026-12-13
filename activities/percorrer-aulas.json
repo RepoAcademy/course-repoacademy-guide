@@ -1,0 +1,36 @@
+{
+  "id": "pratica-percorrer-aulas",
+  "title": "Pratique a navegação de um curso",
+  "questions": [
+    {
+      "id": "retorno-ao-curso",
+      "revision": 1,
+      "type": "multiple-choice",
+      "statement": "Que ação mostra novamente a lista de aulas do curso em que você está?",
+      "options": [
+        {
+          "id": "proxima",
+          "text": "Abra Próxima para avançar uma aula."
+        },
+        {
+          "id": "voltar-ao-curso",
+          "text": "Selecione Voltar ao curso."
+        },
+        {
+          "id": "importar",
+          "text": "Abra Importar e verifique o repositório de novo."
+        }
+      ],
+      "correctOptionId": "voltar-ao-curso",
+      "explanation": "Voltar ao curso leva à estrutura de módulos e aulas da revisão aberta."
+    },
+    {
+      "id": "recarregar-mantem-revisao",
+      "revision": 1,
+      "type": "true-false",
+      "statement": "Se o material continuar salvo, recarregar o endereço da aula reabre a mesma aula na mesma revisão.",
+      "correctAnswer": true,
+      "explanation": "O endereço identifica a aula e a revisão que já foi importada."
+    }
+  ]
+}

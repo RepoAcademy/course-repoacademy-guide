@@ -1,0 +1,36 @@
+{
+  "id": "pratica-confirmar-importacao",
+  "title": "Pratique a conferência da prévia",
+  "questions": [
+    {
+      "id": "dados-da-previa",
+      "revision": 1,
+      "type": "multiple-choice",
+      "statement": "Você abriu a prévia. O que deve conferir antes de adicionar o curso?",
+      "options": [
+        {
+          "id": "aba-do-navegador",
+          "text": "Apenas o texto na aba do navegador."
+        },
+        {
+          "id": "dados-do-curso",
+          "text": "Título, autoria, licença, versão e revisão exibidos na prévia."
+        },
+        {
+          "id": "nome-do-modulo",
+          "text": "Apenas o nome do primeiro módulo."
+        }
+      ],
+      "correctOptionId": "dados-do-curso",
+      "explanation": "Esses dados permitem confirmar se o conteúdo e a revisão correspondem ao que você esperava importar."
+    },
+    {
+      "id": "falha-preserva-biblioteca",
+      "revision": 1,
+      "type": "true-false",
+      "statement": "Uma verificação que falha preserva os conteúdos já salvos na biblioteca.",
+      "correctAnswer": true,
+      "explanation": "A verificação ocorre antes da inclusão. Se falhar, o conteúdo que já estava na biblioteca continua lá."
+    }
+  ]
+}

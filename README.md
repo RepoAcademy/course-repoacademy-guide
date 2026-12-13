@@ -9,7 +9,9 @@ Guia prático para quem vai usar o RepoAcademy pela primeira vez. A trilha reún
 3. Confira o título **Primeiros passos no RepoAcademy** na prévia e confirme a adição à biblioteca.
 4. Abra o guia na **Biblioteca**, selecione **Trilha Primeiros passos no RepoAcademy** e siga a aula recomendada.
 
-O curso usa a RACS 1.0.0. A versão 0.2.0 acrescenta a trilha e mantém as quatro aulas da versão 0.1.0. Os exercícios são orientações de prática escritas nas aulas.
+O curso usa a RACS 1.0.0. A versão 0.3.0 mantém a trilha e as quatro aulas e acrescenta um questionário de duas questões e dois flashcards a cada aula.
+
+Abra **Exercícios** para responder ao questionário e conferir o resultado. Depois, selecione **Abrir cartões da aula**, revele o verso de cada cartão e avalie sua resposta. Os cartões que você já estudou aparecem em **Revisões** de acordo com o vencimento.
 
 ## Licença
 

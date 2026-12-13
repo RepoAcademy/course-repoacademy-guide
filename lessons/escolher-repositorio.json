@@ -3,6 +3,13 @@
   "revision": 1,
   "title": "Escolha um repositório compatível",
   "required": true,
-  "estimatedMinutes": 4,
-  "content": "lessons/escolher-repositorio.md"
+  "estimatedMinutes": 7,
+  "content": "lessons/escolher-repositorio.md",
+  "activities": [
+    {
+      "id": "pratica-escolher-repositorio",
+      "path": "activities/escolher-repositorio.json"
+    }
+  ],
+  "flashcards": "flashcards/escolher-repositorio.json"
 }

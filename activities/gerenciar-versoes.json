@@ -1,0 +1,36 @@
+{
+  "id": "pratica-gerenciar-versoes",
+  "title": "Pratique a gestão de versões",
+  "questions": [
+    {
+      "id": "versao-adicional",
+      "revision": 1,
+      "type": "multiple-choice",
+      "statement": "Você confirmou a adição de uma nova versão. O que acontece com a anterior?",
+      "options": [
+        {
+          "id": "substituida",
+          "text": "É substituída automaticamente pelos arquivos novos."
+        },
+        {
+          "id": "removida",
+          "text": "É removida da lista e precisa ser importada novamente."
+        },
+        {
+          "id": "independente",
+          "text": "Continua na biblioteca, separada da versão nova."
+        }
+      ],
+      "correctOptionId": "independente",
+      "explanation": "Cada revisão adicionada fica em uma entrada própria. Importar uma nova versão preserva a anterior."
+    },
+    {
+      "id": "mesma-revisao-duplica",
+      "revision": 1,
+      "type": "true-false",
+      "statement": "Verificar novamente a mesma revisão que já está ativa cria outra cópia na biblioteca.",
+      "correctAnswer": false,
+      "explanation": "A aplicação reconhece a revisão já ativa e oferece abrir a entrada existente."
+    }
+  ]
+}

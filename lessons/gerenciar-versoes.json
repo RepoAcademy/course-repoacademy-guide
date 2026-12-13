@@ -3,6 +3,13 @@
   "revision": 1,
   "title": "Gerencie versões na biblioteca",
   "required": true,
-  "estimatedMinutes": 5,
-  "content": "lessons/gerenciar-versoes.md"
+  "estimatedMinutes": 8,
+  "content": "lessons/gerenciar-versoes.md",
+  "activities": [
+    {
+      "id": "pratica-gerenciar-versoes",
+      "path": "activities/gerenciar-versoes.json"
+    }
+  ],
+  "flashcards": "flashcards/gerenciar-versoes.json"
 }
